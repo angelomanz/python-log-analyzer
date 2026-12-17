@@ -1,0 +1,9 @@
+Dec 16 10:12:01 web-server sshd[1021]: Failed password for invalid user admin from 192.168.1.45 port 54321 ssh2
+Dec 16 10:12:04 web-server sshd[1021]: Failed password for invalid user admin from 192.168.1.45 port 54322 ssh2
+Dec 16 10:12:07 web-server sshd[1021]: Failed password for root from 192.168.1.45 port 54323 ssh2
+Dec 16 10:12:10 web-server sshd[1021]: Failed password for root from 192.168.1.45 port 54324 ssh2
+Dec 16 10:12:15 web-server sshd[1021]: Failed password for ubuntu from 192.168.1.45 port 54325 ssh2
+Dec 16 10:14:22 web-server sshd[1045]: Accepted password for angelo from 10.0.0.12 port 49812 ssh2
+Dec 16 10:18:03 web-server sshd[1088]: Failed password for root from 203.0.113.88 port 60112 ssh2
+Dec 16 10:18:09 web-server sshd[1088]: Failed password for invalid user test from 203.0.113.88 port 60115 ssh2
+Dec 16 10:25:41 web-server sshd[1102]: Accepted publickey for deploy from 10.0.0.5 port 51200 ssh2
